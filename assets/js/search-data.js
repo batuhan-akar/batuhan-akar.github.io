@@ -16,7 +16,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/lists/";
           },
-        },{id: "post-superintelligence-will-be-a-multi-agent-system",
+        },{id: "post-personal-worlds",
+        
+          title: "Personal Worlds",
+        
+        description: "On personal worlds, abstract thinking, and shaping the reality around us.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/personal-worlds/";
+          
+        },
+      },{id: "post-superintelligence-will-be-a-multi-agent-system",
         
           title: "Superintelligence Will Be a Multi-Agent System",
         
