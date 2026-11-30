@@ -32,6 +32,15 @@ hr {
   border-top: 1px solid var(--global-divider-color);
 }
 
+.footnotes > ol {
+  padding-left: 0;
+  list-style-position: inside;
+
+  > li > p:first-child {
+    display: inline;
+  }
+}
+
 table {
   td,
   th {
