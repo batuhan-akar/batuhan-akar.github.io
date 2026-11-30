@@ -11,3 +11,4 @@ nav_order: 1
 - [Translated Poems](/lists/translated-poems/)
 - [Books](/books/)
 - [Quotes](/quotes/)
+- [Links](/lists/links/)
