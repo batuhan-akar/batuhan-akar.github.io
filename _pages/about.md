@@ -34,3 +34,5 @@ A good way for me to relax is to go on long walks or make soup. Outside of my st
 I enjoy meeting new people, so if any of my interests catches your attention, don't hesitate to reach out!
 
 Feel free to leave anonymous feedback [here](https://docs.google.com/forms/d/e/1FAIpQLSdHl3gVYcGYGoBoo_H2Cj-RZdX6GvD3Gliv_alNtq8Wst1NlA/viewform?usp=header).
+
+I currently enjoy this song: [di mi](https://open.spotify.com/track/1MHl7vhUtiSkZ0belDEnhT?si=f9c92bfc7a6d485f)
